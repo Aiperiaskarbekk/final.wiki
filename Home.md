@@ -1,3 +1,5 @@
+The 15 Puzzle, also called Game of Fifteen, is a sliding puzzle that consists of a frame of numbered square tiles in random order with one tile missing. To solve the puzzle, the players must place the tiles in order by making sliding moves that use the empty space.
+
 # **Screenshots**
 
 ### _Not solved puzzle_
